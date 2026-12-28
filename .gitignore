@@ -4,3 +4,4 @@ __pycache__/
 models/*.joblib
 .env
 .venv/
+docs/*.pdf
