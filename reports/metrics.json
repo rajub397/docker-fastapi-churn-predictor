@@ -1,0 +1,9 @@
+{
+  "rows_total": 2500,
+  "rows_train": 2000,
+  "rows_test": 500,
+  "churn_rate": 0.516,
+  "accuracy": 0.734,
+  "f1": 0.7377,
+  "roc_auc": 0.8041
+}
